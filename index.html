@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>constraint-form-validation-api</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+@import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&display=swap');
+</style>
+</head>
+<body>
+    <div id="container">
+        <form id="signup-form" >
+                
+            <label class="Email label-bar" for="email-contact">Email: </label>
+            <input type="email" class="input-bar" id="email-contact" name="email-contact" placeholder="Enter your mail" required pattern="[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}"/>        
+                       
+            <label class="country label-bar" for="country-name">Country: </label>
+            <input type="text" class="input-bar" id="country-name" name="country-name" placeholder="Enter your country" required minlength="4"/>
+                           
+            <label class="postal label-bar" for="postal-code">Postal code: </label>
+            <input type="number" class="input-bar" id="postal-code" name="postal-code" placeholder="Enter your postal code" required min="5"/>
+                    
+            <label class="first-Password label-bar" for="password">Password </label>
+            <input type="password" class="input-bar" id="password" name="password" required pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[\W_]).{8,}$"/>
+            
+            <label class="second-Password label-bar" for="password-confirm">Password </label>
+            <input type="password" class="input-bar" id="password-confirm" name="password-confirm" required />
+                        
+            <button class="footer" class="input-bar" id="submit-info" type="submit"> Sign up</button>
+             
+            
+        </form>
+    </div>
+    
+</body>
+<script src="./main.js" defer></script>
+</html>
