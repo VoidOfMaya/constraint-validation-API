@@ -14,13 +14,13 @@
         <form id="signup-form" >
                 
             <label class="Email label-bar" for="email-contact">Email: </label>
-            <input type="email" class="input-bar" id="email-contact" name="email-contact" placeholder="Enter your mail" required pattern="[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}"/>        
+            <input type="email" class="input-bar" id="email-contact" name="email-contact" placeholder="Enter your mail" required />        
                        
             <label class="country label-bar" for="country-name">Country: </label>
             <input type="text" class="input-bar" id="country-name" name="country-name" placeholder="Enter your country" required minlength="4"/>
                            
             <label class="postal label-bar" for="postal-code">Postal code: </label>
-            <input type="number" class="input-bar" id="postal-code" name="postal-code" placeholder="Enter your postal code" required min="5"/>
+            <input type="number" class="input-bar" id="postal-code" name="postal-code" placeholder="Enter your postal code" required min="1000" max="9999"/>
                     
             <label class="first-Password label-bar" for="password">Password </label>
             <input type="password" class="input-bar" id="password" name="password" required pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[\W_]).{8,}$"/>
